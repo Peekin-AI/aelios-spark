@@ -410,7 +410,7 @@ areas those are.
 
 ## Managed offering
 
-For production, [Aelios AI](https://aeliosai.com) wraps the OSS agent
+For production, [Peekin AI](https://peekinduck.ai) wraps the OSS agent
 code path with the surfaces a serious deployment actually needs:
 
 - **Autoscaling**, multi-tenant agents, hosted control plane — no
