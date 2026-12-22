@@ -207,7 +207,7 @@ For PRs that touch the agent loop, include:
   the easiest place to write one).
 - **Design discussion?** Open an issue tagged `discussion` — much
   cheaper than writing the PR and finding out the approach was wrong.
-- **Anything else?** Email <victor@aeliosai.com>.
+- **Anything else?** Email <victor@peekinduck.ai>.
 
 ## License
 
