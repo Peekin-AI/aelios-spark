@@ -34,7 +34,7 @@ own API keys for OpenAI, Daily, Deepgram, Cartesia.
 > [roadmap](ROADMAP.md).
 
 > **Looking for production scale?** The managed version is
-> [Aelios AI](https://aeliosai.com) — autoscaling, multi-tenant
+> [Peekin AI](https://peekinduck.ai) — autoscaling, multi-tenant
 > agents, hosted control plane, continuous-learning loops, and a
 > separate **video demo agent** that learns your software and
 > streams hands-free product demos 24/7. The OSS Aelios Spark widget is the
