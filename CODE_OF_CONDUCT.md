@@ -8,7 +8,7 @@ https://www.contributor-covenant.org/version/2/1/code_of_conduct/
 
 ## Reporting
 
-To report a violation, contact **victor@aeliosai.com**.
+To report a violation, contact **victor@peekinduck.ai**.
 
 Reports are handled confidentially. We will acknowledge receipt within
 three business days and respond with the outcome of any review.
